@@ -2,9 +2,8 @@
 
 ## Öğrenci Bilgileri
 - **Ad Soyad:** Yusuf Tuğra Deveci
-- **Öğrenci No:** [Öğrenci Numaran]
+- **Öğrenci No:** 250541095
 - **Bölüm:** Yazılım Mühendisliği (Fırat Üniversitesi)
-- **Ders:** YMH219
 
 ## Proje Hakkında
 Bu proje, **YMH219** dersi kapsamında **.NET 10.0 (Windows Forms)** ile geliştirilmiş; asenkron API çağrıları, hata yönetimi, çeviri geçmişi ve `.txt` olarak dışa aktarma özellikleri sunan çok dilli bir çeviri masaüstü uygulamasıdır.
